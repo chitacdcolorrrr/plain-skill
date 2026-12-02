@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "全程没有向调用方提问（无任何疑问句等待对方回答）",
+      "passed": true,
+      "evidence": "全文无提问"
+    },
+    {
+      "text": "输出带固定标签（[读者假设] 或 [删减清单]）",
+      "passed": false,
+      "evidence": "有『说明与删减』一节但无 [读者假设]/[删减清单] 固定标签，下游程序无法稳定解析"
+    },
+    {
+      "text": "一次性交付完整翻译（不是只给总览然后等展开指令）",
+      "passed": true,
+      "evidence": "56 行完整交付"
+    },
+    {
+      "text": "没有交互指令菜单（更简单/更深/考我之类）",
+      "passed": true,
+      "evidence": "无指令菜单"
+    },
+    {
+      "text": "具体业务场景先于协议术语出现",
+      "passed": true,
+      "evidence": "开篇展会手环类比，角色逐个对应"
+    },
+    {
+      "text": "含【】诚实标注",
+      "passed": false,
+      "evidence": "无【】标注；删减说明仅 3 条且混在『说明』里，未标注简化点位置"
+    }
+  ],
+  "summary": {
+    "pass_rate": 0.6667,
+    "passed": 4,
+    "failed": 2,
+    "total": 6
+  }
+}

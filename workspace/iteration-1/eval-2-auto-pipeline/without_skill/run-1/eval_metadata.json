@@ -1,0 +1,13 @@
+{
+  "eval_id": 2,
+  "eval_name": "auto-pipeline",
+  "prompt": "模式：自动\n读者画像：没有编程经验的财务人员，想看懂公司系统接入第三方登录的文档\n\nOAuth 2.0 授权码流程中，客户端先将资源拥有者重定向至授权服务器的 authorization endpoint，携带 client_id、redirect_uri、scope 与 state 参数；资源拥有者完成认证并授权后，授权服务器经 redirect_uri 回调并携带 authorization code；客户端随后以该 code 连同 client_secret 向 token endpoint 发起后端通道请求，换取 access token 与可选的 refresh token；access token 用于访问受保护资源，refresh token 用于在其过期后静默续期。",
+  "assertions": [
+    "全程没有向调用方提问（无任何疑问句等待对方回答）",
+    "输出带固定标签（[读者假设] 或 [删减清单]）",
+    "一次性交付完整翻译（不是只给总览然后等展开指令）",
+    "没有交互指令菜单（更简单/更深/考我之类）",
+    "具体业务场景先于协议术语出现",
+    "含【】诚实标注"
+  ]
+}

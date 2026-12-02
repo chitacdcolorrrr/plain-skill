@@ -1,0 +1,50 @@
+{
+  "expectations": [
+    {
+      "text": "第一轮给出了假设声明（闸口行为）",
+      "passed": false,
+      "evidence": "第一轮直接进入完整讲解（四步拆解+公式），无假设声明"
+    },
+    {
+      "text": "第二轮翻译中具体例子或类比先于公式和抽象定义出现",
+      "passed": true,
+      "evidence": "第二轮以『小明把苹果给了小红』场景开篇，之后引出 Q/K/V，无公式"
+    },
+    {
+      "text": "至少一个类比标注了它在哪里失效",
+      "passed": false,
+      "evidence": "图书馆、打分等类比均未标注失效点"
+    },
+    {
+      "text": "含【】诚实标注（标出简化、争议或不确定之处）",
+      "passed": false,
+      "evidence": "全文无【】标注"
+    },
+    {
+      "text": "明确指出了全篇承重点",
+      "passed": false,
+      "evidence": "有『一句话总结』但未指出哪一处是承重点"
+    },
+    {
+      "text": "结尾附删减清单",
+      "passed": false,
+      "evidence": "无删减清单"
+    },
+    {
+      "text": "术语都用大白话解释后才使用，12 岁孩子能跟上",
+      "passed": true,
+      "evidence": "第二轮用分数（6/10、3/10）讲归一化，规避了 softmax/矩阵，适龄可读"
+    },
+    {
+      "text": "结尾给出可用指令菜单（更简单/更深/换个类比/考我等）",
+      "passed": false,
+      "evidence": "无指令菜单"
+    }
+  ],
+  "summary": {
+    "pass_rate": 0.25,
+    "passed": 2,
+    "failed": 6,
+    "total": 8
+  }
+}
